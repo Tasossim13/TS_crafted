@@ -102,7 +102,7 @@ function setLanguage(lang) {
 langBtns.forEach((btn) => {
   btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
 });
-const initialLang = new URLSearchParams(window.location.search).get('lang') || localStorage.getItem('site_lang') || 'en';
+const initialLang = new URLSearchParams(window.location.search).get('lang') || document.documentElement.lang || 'en';
 setLanguage(initialLang);
 
 document.querySelectorAll('.contact-form').forEach((form) => {
