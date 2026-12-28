@@ -45,7 +45,29 @@ body[data-lang="el"] .lang-en{display:none !important}
   text-align: right;
 }
 
+.icon-definitions {
+  display: none;
+}
+
+.icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.125em;
+}
+
+.item-icon .icon,
+.service-arrow .icon {
+  display: block;
+}
+
 .marquee-track {
+  width: max-content;
   gap: 0;
 }
 
@@ -110,5 +132,13 @@ body[data-lang="el"] .lang-en{display:none !important}
 @keyframes slide {
   to {
     transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 800px) {
+  .contact-form input:not([type="hidden"]),
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 16px;
   }
 }
