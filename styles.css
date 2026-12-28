@@ -97,14 +97,6 @@ body[data-lang="el"] .lang-en{display:none !important}
   color: var(--muted);
 }
 
-.contact .form-status {
-  color: #566a00;
-}
-
-.contact .form-status.is-error {
-  color: #a33222;
-}
-
 .art-logo {
   position: absolute;
   top: 50%;
@@ -157,10 +149,6 @@ body[data-lang="el"] .lang-en{display:none !important}
 
 .marquee {
   margin-top: 24px;
-}
-
-.form-status.is-error {
-  color: #ffb4a9;
 }
 
 .site-header {
